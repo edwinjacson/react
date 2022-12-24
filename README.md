@@ -1,1 +1,2 @@
-# react
+# ReactJS
+Namaste React Assignments
