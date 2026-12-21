@@ -9,7 +9,7 @@ const parent = React.createElement(
         "div",
         {id: "child", key: "child"},
         [
-            React.createElement("h1", {key: "child-h1"}, "I'm H1"),
+            React.createElement("h1", {key: "child-h1"}, "I'm H1 updated"),
             React.createElement("h2", {key: "child-h2"}, "I'm H2")
         ]
         ),
