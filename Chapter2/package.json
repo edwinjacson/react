@@ -1,0 +1,29 @@
+{
+  "name": "chapter1",
+  "version": "1.0.0",
+  "description": "react chapter 1",
+  "scripts": {
+    "postinstall": "patch-package",
+    "test": "jest",
+    "start": "parcel index.html",
+    "build": "parcel build index.html"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/edwinjacson/react.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/edwinjacson/react/issues"
+  },
+  "homepage": "https://github.com/edwinjacson/react#readme",
+  "devDependencies": {
+    "parcel": "^2.16.4",
+    "patch-package": "^8.0.1"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}
