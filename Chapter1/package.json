@@ -1,0 +1,22 @@
+{
+  "name": "chapter1",
+  "version": "1.0.0",
+  "description": "react chapter 1",
+  "main": "app.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/edwinjacson/react.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/edwinjacson/react/issues"
+  },
+  "homepage": "https://github.com/edwinjacson/react#readme",
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  }
+}
