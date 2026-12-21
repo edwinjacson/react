@@ -2,8 +2,8 @@
   "name": "chapter1",
   "version": "1.0.0",
   "description": "react chapter 1",
-  "main": "app.js",
   "scripts": {
+    "postinstall": "patch-package",
     "test": "jest"
   },
   "repository": {
@@ -17,6 +17,11 @@
   },
   "homepage": "https://github.com/edwinjacson/react#readme",
   "devDependencies": {
-    "parcel": "^2.16.4"
+    "parcel": "^2.16.4",
+    "patch-package": "^8.0.1"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   }
 }

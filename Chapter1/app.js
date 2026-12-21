@@ -7,18 +7,18 @@ const parent = React.createElement(
     [
         React.createElement(
         "div",
-        {id: "child"},
+        {id: "child", key: "child"},
         [
-            React.createElement("h1", {}, "I'm H1"),
-            React.createElement("h2", {}, "I'm H2")
+            React.createElement("h1", {key: "child-h1"}, "I'm H1"),
+            React.createElement("h2", {key: "child-h2"}, "I'm H2")
         ]
         ),
         React.createElement(
         "div",
-        {id: "child2"},
+        {id: "child2", key: "child2"},
         [
-            React.createElement("h1", {}, "I'm H1"),
-            React.createElement("h2", {}, "I'm H2")
+            React.createElement("h1", {key: "child2-h1"}, "I'm H1"),
+            React.createElement("h2", {key: "child2-h2"}, "I'm H2")
         ]
     )]
 )
