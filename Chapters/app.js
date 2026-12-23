@@ -58,7 +58,7 @@ const Header = () => {
           </button>
         </div>
         <div className="right">
-          {name} <img src={foodFireLogo} alt="User Icon" />
+            <img src={foodFireLogo} alt="User Icon" />
         </div>
       </header>
     </>
