@@ -3,27 +3,42 @@ import ReactDOM from "react-dom/client";
 import "./index.css";
 import foodFireLogo from "./public/Images/foodFireLogo.png";
 import { IMG_CDN_URL } from "./public/Common/constants";
+import { restaurantList } from "./public/Common/data";
 
-const name = "EdwinJacson Jacob";
+/* My Food App structure will look like this, 
+            1) Header
+                - Logo
+                - Nav Items(right side)
+                - Cart
+            2) Body
+                - Search bar
+                - Restaurants List
+                    - Restaurant card
+                        - Image
+                        - Name
+                        - Rating
+            3) Footer
+                - Links
+                - Copyrights
+       
+*/
 
-//const heading = React.createElement("h1", { id: "heading" }, "Hello world from React!");
-const JsxHeading = () => (
+console.log("greetings");
+
+const AppLayout = () => (
     <>
-        <h1 className="jack">Heading from JSX</h1>
-        <h2>heading 2 test</h2>
+        <Title/>
+        <Header/>
+        <Body/>
+        <Footer/>
     </>
-);
+)
 
-function Greeting(){
-    return (<>
-                <JsxHeading/>
-                <h1>Hello Edwin greetings!!!</h1>
-           </>)
-}
-const root = ReactDOM.createRoot(document.getElementById("root"));
-
-console.log(<Greeting/>);
-//root.render(<Greeting/>);
+const Title = () => (
+    <a href="/">
+        <img className="logo" src={foodFireLogo} alt="Food Fire Logo"/>
+    </a>
+)
 
 const Header = () => {
   return (
@@ -50,4 +65,61 @@ const Header = () => {
   );
 };
 
-root.render(<Header/>);
+const Body = () => {
+    return (
+        <div className="restuarant-list">
+            {
+                restaurantList.map(restaurant => {
+                    return <RestaurantCard key={restaurant.data.id} {...restaurant.data}/>;
+                })
+            }
+        </div>
+    )
+}
+
+const RestaurantCard = ({
+  cloudinaryImageId,
+  name,
+  cuisines,
+  area,
+  lastMileTravelString,
+  costForTwoString,
+  avgRating,
+}) => {
+    return (
+        <div className="card">
+             <img src={IMG_CDN_URL + cloudinaryImageId} />
+            <h2>{name}</h2>
+            <h4>{cuisines.join(", ")}</h4>
+            <h4>{area}</h4>
+            <span>
+                <h4>
+                <i className="fa-solid fa-star"></i>
+                {avgRating}
+                </h4>
+                <h4>{lastMileTravelString}</h4>
+                <h4>{costForTwoString}</h4>
+            </span>
+        </div>
+    )
+};
+
+const Footer = () => {
+  const year = new Date().getFullYear();
+  return (
+    <div className="footer">
+      Created By
+      <i className="fa-solid fa-heart"></i>
+      <a href="https://www.linkedin.com/in/edwinjacson-jacob-1552072b/" target="_blank">
+        EdwinJacson Jacob
+      </a>
+      <i className="fa-solid fa-copyright"></i>
+      {year}
+      <strong>
+        Food<span>Fire</span>
+      </strong>
+    </div>
+  );
+};
+const root = ReactDOM.createRoot(document.getElementById("root"));
+root.render(<AppLayout />);
