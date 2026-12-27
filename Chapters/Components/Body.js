@@ -1,6 +1,6 @@
 import { restaurantList } from "../public/Common/data";
 import RestaurantCard from "./Restaurant";
-import useState from "react";
+import { useState } from "react";
 
 function filterData(searchText, restaurants) {
     return filterData = restaurants.filter(restaurant => 
